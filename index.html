@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="index.js"></script>
+</head>
+<body>
+    <style>
+       label{
+        padding: 10px;
+       }
+       input{
+        padding: 5px;
+       
+       }
+       #register{
+        border-style: solid;
+        border-width: 0.5px;
+        padding: 40px;
+        width: 180px;
+        position: absolute;
+        margin-top: 16%;
+        margin-left: 40%;
+
+       }
+       button{
+        background-color: blue;
+        color: aliceblue;
+        position: absolute;
+        margin-left: 23% ;
+       
+       }
+       #quizsection{
+         border-style: solid;
+        border-width: 0.5px;
+        padding: 40px;
+        width: 180px;
+              position: absolute;
+              margin-top: 10%;
+              margin-left: 40%;
+       }
+       #result{
+    position: absolute;
+              margin-top: 10%;
+              margin-left: 40%;
+       }
+       #profileResult{
+         border-style: solid;
+        border-width: 0.5px;
+         position: absolute;
+              margin-top: 20%;
+              margin-left: 40%;
+       }
+       
+    </style>
+    <div id="register">
+        <label>Name<br><input placeholder="Your name"  id="name"></label><br>
+          <label>Email<br><input placeholder="Your email" type="email" id="email"></label><br>
+           <label>Age<br><input placeholder="Your age" type="number" id="age"></label><br><br>
+           <button onclick="submit()">submit</button>
+    </div>
+
+   <div id="quizsection"  style="display: none;" >
+     <h2>Quiz App</h2>
+  <form id="quizForm"></form><br><br>
+  <button onclick="submitQuiz()">Submit</button>
+  
+  </div>
+  <div class="result" id="result"></div>
+  <div id="profileResult" ></div>
+
+</body>
+</html>
